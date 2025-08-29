@@ -1,0 +1,429 @@
+:root {
+    --nav-color: #02002B;
+    --main-color:  #ffffdc;
+    --third-color: orangered;
+  }
+  
+  *, ::after, ::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    font-size: 62.5%;
+  }
+  
+  body {
+    background-color: #ffffdc;
+    color: var(--nav-color);
+    scroll-behavior: smooth;
+  }
+  
+  nav {
+    background-color: var(--nav-color);
+    color: #ffffdc;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 30px;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    z-index: 1;
+  }
+  
+  nav div {
+    display:flex;
+    align-items: center;
+    gap: 2rem;
+  }
+  
+  
+  img {
+    width: 60px
+  }
+  
+  nav ul {
+    display: flex;
+    list-style-type: none;
+    width: 35vw;
+    justify-content: space-around;
+    font-size: 1.8rem; 
+  }
+  
+  a {
+    text-decoration : none;
+    color: var(--main-color);
+  }
+  
+  nav ul a:hover {
+    color: orangered;
+    border-bottom: 1px double orangered;
+  }
+  
+  main {
+    display:grid;
+    grid-template-columns: minmax(2rem, 1fr) minmax(min-content, 70rem) minmax(2rem, 1fr);
+  position: relative;
+  top: 40px;
+  }
+  
+  section {
+    grid-column: 2/3;
+  }
+  
+  #hero {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    gap: 2rem;
+  }
+  
+  #hero {
+    font-size: 2rem
+  }
+  
+  #hero form {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  #form input[type="email"] {
+    width: 100%;
+    min-width: 370px;
+    padding: 5px;
+    height: 40px;
+  }
+  
+  #form input[type="submit"] {
+    width: 50%;
+    margin: 0 auto;
+    height: 40px;
+    font-weight: bold;
+    font-size: 1.8rem;
+    background-color: var(--third-color);
+    cursor: pointer;
+    border: none;
+  }
+  
+  .feature {
+    display: flex;
+    align-items: center;
+    
+  }
+  .icon {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--third-color);
+    margin: 20px;
+  }
+  
+  .feature h2 {
+    font-size: 2.2rem;
+  }
+  
+  .feature p {
+    font-size: 1.3rem;
+  }
+  
+  #youtube-video {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+  }
+  
+  #youtube-video iframe {
+    width: 100%;
+    max-width: 560px;
+  }
+  
+  #products {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+  }
+  
+  .product {
+    border: 1px solid black;
+    width: 30%;
+    margin: 2rem;
+    
+  
+  }
+  
+  .product h3 {
+    width: 100%;
+    padding: 8px 0;
+    text-align: center;
+    background-color: gray;
+    
+  }
+  
+  .product ol {
+    list-style-type: none;
+    text-align: center;
+    margin: 5px auto;
+  }
+  
+  .product-inner  {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.2rem;
+  }
+  
+  .btn {
+    padding: 10px 20px;
+    margin: 20px auto;
+    background-color: var(--third-color);
+  }
+  
+  h4 {
+    font-size: 2rem;
+    margin: 10px auto;
+  }
+  
+  button {
+    cursor: pointer;
+    border: none;
+  }
+  
+  
+  @media(max-width: 750px) {
+    nav ul {
+      font-size:1.4rem;
+      flex-direction: column;
+      max-width: 200px;
+      text-align: center;
+    }
+    #products {
+      flex-direction: column;
+      align-items: center;
+  
+    }
+    .product {
+      width: 100%;
+      max-width: 300px;
+    }
+  }
+  
+ :root {
+  --nav-color: #02002B;
+  --main-color:  #ffffdc;
+  --third-color: orangered;
+}
+
+*, ::after, ::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  background-color: #ffffdc;
+  color: var(--nav-color);
+  scroll-behavior: smooth;
+}
+
+nav {
+  background-color: var(--nav-color);
+  color: #ffffdc;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 30px;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+  z-index: 1;
+}
+
+nav div {
+  display:flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+
+img {
+  width: 60px
+}
+
+nav ul {
+  display: flex;
+  list-style-type: none;
+  width: 35vw;
+  justify-content: space-around;
+  font-size: 1.8rem; 
+}
+
+a {
+  text-decoration : none;
+  color: var(--main-color);
+}
+
+nav ul a:hover {
+  color: orangered;
+  border-bottom: 1px double orangered;
+}
+
+main {
+  display:grid;
+  grid-template-columns: minmax(2rem, 1fr) minmax(min-content, 80rem) minmax(2rem, 1fr);
+  position: relative;
+  top: 40px;
+}
+
+section {
+  grid-column: 2/3;
+}
+
+#hero {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  gap: 2rem;
+}
+
+#hero {
+  font-size: 2rem
+}
+
+#hero form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+#form input[type="email"] {
+  width: 100%;
+  min-width: 370px;
+  padding: 5px;
+  height: 40px;
+}
+
+#form input[type="submit"] {
+  width: 50%;
+  margin: 0 auto;
+  height: 40px;
+  font-weight: bold;
+  font-size: 1.8rem;
+  background-color: var(--third-color);
+  cursor: pointer;
+  border: none;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  
+}
+.icon {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--third-color);
+  margin: 20px;
+}
+
+.feature h2 {
+  font-size: 2.2rem;
+}
+
+.feature p {
+  font-size: 1.3rem;
+}
+
+#youtube-video {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+#youtube-video iframe {
+  width: 100%;
+  max-width: 560px;
+}
+
+#products {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.product {
+  border: 1px solid black;
+  width: 30%;
+  margin: 2rem;
+  
+
+}
+
+.product h3 {
+  width: 100%;
+  padding: 8px 0;
+  text-align: center;
+  background-color: gray;
+  
+}
+
+.product ol {
+  list-style-type: none;
+  text-align: center;
+  margin: 5px auto;
+}
+
+.product-inner  {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.2rem;
+}
+
+.btn {
+  padding: 10px 20px;
+  margin: 20px auto;
+  background-color: var(--third-color);
+}
+
+h4 {
+  font-size: 2rem;
+  margin: 10px auto;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+
+@media(max-width: 750px) {
+  nav ul {
+    font-size:1.4rem;
+    flex-direction: column;
+    max-width: 200px;
+    text-align: center;
+  }
+  #products {
+    flex-direction: column;
+    align-items: center;
+
+  }
+  .product {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+   
